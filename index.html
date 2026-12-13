@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouaad Kriouile portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a data analyst working in banking and insurance. Visitors read a profile, a career timeline, project highlights, skills, certifications and education, and find contact details. Deep navy design with an illustrated data pipeline, like a professional one-page resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#0a2540;--deep:#071a2e;--sky:#8fd3ff;--pink:#ff5c8a;--white:#fff;--soft:#c9d8e8;--line:rgba(143,211,255,.18);--paper:light-dark(#ffffff,#0d2c4b);--pink2:light-dark(#d61f56,#ff7aa0);--ink:light-dark(#0a2540,#eef5fc);--mute:light-dark(#4a5f76,#a9bfd6);--rule:light-dark(#dbe4ee,#1d4064)}
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:600}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:300;letter-spacing:-.01em}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(7,26,46,.92);backdrop-filter:blur(8px);color:var(--white);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-weight:700;letter-spacing:.01em;flex:none}
+nav b i{font-style:normal;color:var(--pink)}
+nav .scroll{display:flex;gap:4px;margin-left:auto}
+nav .scroll a{flex:none;text-decoration:none;color:var(--soft);font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center}
+nav .scroll a:hover{color:var(--white);background:rgba(143,211,255,.1)}
+@media(max-width:700px){nav b{display:none}nav .scroll{margin:0}}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+<b>Mouaad Kriouile<i>.</i></b>
+<div class="scroll">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--sea);color:var(--white);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.id img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--sky)}
+.id span{font-size:15px;color:var(--sky);line-height:1.4}
+.id span b{display:block;color:var(--white);font-size:17px;font-weight:600}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:300;letter-spacing:-.02em;line-height:1}
+.hero h1 strong{font-weight:700;display:block}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:34em;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
+.cta .p{background:var(--pink);color:#fff}
+.cta .s{border:1.5px solid var(--sky);color:var(--sky)}
+.cta a:hover{filter:brightness(1.08)}
+.art{width:100%;height:auto;display:block}
+.art text{font:600 13px "Hanken Grotesk",sans-serif}
+.flow{stroke-dasharray:6 8;animation:run 1.6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-28}}
+.hero .strip{margin-top:clamp(28px,4vw,48px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip div{padding:22px 16px 26px 0}
+.strip div+div{padding-left:20px;border-left:1px solid var(--line)}
+.strip b{display:block;font-size:clamp(34px,4.4vw,52px);font-weight:300;line-height:1;color:var(--white)}
+.strip b em{font-style:normal;color:var(--pink)}
+.strip span{font-size:15px;color:var(--sky)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:560px;margin:0 auto}}
+@media(max-width:600px){.hero .strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<header class="hero band" id="top">
+<div class="wrap">
+<div>
+<div class="id">
+<img alt="Portrait of Mouaad Kriouile" src="data:image/jpeg;base64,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">
+<span><b>Mouaad Kriouile</b>Tech Lead Data at CGI · Paris area</span>
+</div>
+<h1>Data analyst <strong>for finance &amp; insurance</strong></h1>
+<p class="lead">Four years designing, automating and validating data processes for banks and insurers — from regulatory controls at Caisse des Dépôts to leading Alteryx architecture on Dexia's financial steering project.</p>
+<div class="cta"><a class="p" href="#contact">Get in touch</a><a class="s" href="#experience">See my work</a></div>
+</div>
+
+<svg class="art" viewBox="0 0 560 470" role="img" aria-labelledby="artT">
+<title id="artT">Illustration of a data pipeline: banking, insurance and API sources flow through Alteryx workflows with quality controls into Tableau dashboards and reports</title>
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13406b"/><stop offset="1" stop-color="#0c2e50"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7aa0"/><stop offset="1" stop-color="#e2456f"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6e3ff"/><stop offset="1" stop-color="#6fbef0"/></linearGradient>
+</defs>
+<!-- far grid -->
+<g stroke="#8fd3ff" stroke-opacity=".07">
+<path d="M0 60H560M0 140H560M0 220H560M0 300H560M0 380H560M80 0V470M200 0V470M320 0V470M440 0V470"/>
+</g>
+<!-- sources: database cylinders -->
+<g>
+<g transform="translate(22 58)">
+<ellipse cx="44" cy="70" rx="44" ry="10" fill="#04121f" opacity=".5"/>
+<path d="M0 12v46c0 7 20 12 44 12s44-5 44-12V12" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".5"/>
+<path d="M0 30c0 7 20 12 44 12s44-5 44-12M0 46c0 7 20 12 44 12s44-5 44-12" fill="none" stroke="#8fd3ff" stroke-opacity=".35"/>
+<ellipse cx="44" cy="12" rx="44" ry="12" fill="#1d5a8f" stroke="#8fd3ff" stroke-opacity=".6"/>
+<text x="44" y="96" text-anchor="middle" fill="#c9d8e8">Banking</text>
+</g>
+<g transform="translate(22 188)">
+<ellipse cx="44" cy="70" rx="44" ry="10" fill="#04121f" opacity=".5"/>
+<path d="M0 12v46c0 7 20 12 44 12s44-5 44-12V12" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".5"/>
+<path d="M0 30c0 7 20 12 44 12s44-5 44-12M0 46c0 7 20 12 44 12s44-5 44-12" fill="none" stroke="#8fd3ff" stroke-opacity=".35"/>
+<ellipse cx="44" cy="12" rx="44" ry="12" fill="#1d5a8f" stroke="#8fd3ff" stroke-opacity=".6"/>
+<text x="44" y="96" text-anchor="middle" fill="#c9d8e8">Insurance partners</text>
+</g>
+<g transform="translate(22 318)">
+<rect x="0" y="6" width="88" height="58" rx="10" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".5"/>
+<text x="44" y="42" text-anchor="middle" fill="#8fd3ff" style="font-size:15px">{ API }</text>
+<text x="44" y="90" text-anchor="middle" fill="#c9d8e8">REST · JSON · XML</text>
+</g>
+</g>
+<!-- flows into workflow -->
+<g fill="none" stroke="#8fd3ff" stroke-width="2.2" class="flow">
+<path d="M112 98C170 98 170 200 214 214"/>
+<path d="M112 228C160 228 180 228 214 228"/>
+<path d="M112 350C170 350 170 256 214 242"/>
+</g>
+<!-- workflow panel -->
+<g transform="translate(206 130)">
+<rect x="6" y="10" width="200" height="200" rx="18" fill="#04121f" opacity=".45"/>
+<rect width="200" height="200" rx="18" fill="#0f3760" stroke="#8fd3ff" stroke-opacity=".55"/>
+<rect width="200" height="34" rx="18" fill="#164a7c"/>
+<rect y="18" width="200" height="16" fill="#164a7c"/>
+<circle cx="18" cy="17" r="4.5" fill="#ff5c8a"/><circle cx="32" cy="17" r="4.5" fill="#8fd3ff"/><circle cx="46" cy="17" r="4.5" fill="#fff" opacity=".7"/>
+<text x="188" y="22" text-anchor="end" fill="#c9d8e8" style="font-size:12px">Alteryx workflow</text>
+<!-- nodes -->
+<g stroke="#8fd3ff" stroke-width="2" fill="none" stroke-opacity=".7"><path d="M44 72H88M112 72H156M144 84V112L112 132M88 132L56 150"/></g>
+<circle cx="32" cy="72" r="14" fill="url(#g3)"/><path d="M25 72h14M32 65v14" stroke="#0a2540" stroke-width="2.4"/>
+<rect x="88" y="58" width="24" height="28" rx="6" fill="#fff"/><path d="M93 66h14M93 72h14M93 78h9" stroke="#0a2540" stroke-width="2"/>
+<polygon points="168,58 182,72 168,86 154,72" fill="url(#g2)"/>
+<circle cx="100" cy="132" r="14" fill="url(#g3)"/><path d="M93 132l5 5 9-10" stroke="#0a2540" stroke-width="2.6" fill="none"/>
+<rect x="30" y="144" width="28" height="28" rx="7" fill="url(#g2)"/><path d="M37 164v-8M44 164v-13M51 164v-5" stroke="#fff" stroke-width="2.6"/>
+<text x="100" y="166" fill="#8fd3ff" style="font-size:11.5px">controls</text>
+<text x="100" y="182" fill="#8fd3ff" style="font-size:11.5px">passed</text>
+<text x="150" y="182" fill="#ff5c8a" style="font-size:11.5px;font-weight:700">✓</text>
+</g>
+<text x="306" y="358" text-anchor="middle" fill="#c9d8e8">Automate · control · validate</text>
+<!-- flows out -->
+<g fill="none" stroke="#ff5c8a" stroke-width="2.2" class="flow">
+<path d="M406 200C440 200 440 120 462 116"/>
+<path d="M406 260C440 260 440 330 462 334"/>
+</g>
+<!-- dashboard -->
+<g transform="translate(436 52)">
+<rect x="5" y="8" width="120" height="120" rx="14" fill="#04121f" opacity=".45"/>
+<rect width="118" height="118" rx="14" fill="#fff"/>
+<rect x="12" y="12" width="40" height="8" rx="4" fill="#0a2540" opacity=".75"/>
+<rect x="14" y="74" width="12" height="30" rx="2" fill="#8fd3ff"/>
+<rect x="32" y="58" width="12" height="46" rx="2" fill="#8fd3ff"/>
+<rect x="50" y="66" width="12" height="38" rx="2" fill="#8fd3ff"/>
+<rect x="68" y="44" width="12" height="60" rx="2" fill="#ff5c8a"/>
+<rect x="86" y="52" width="12" height="52" rx="2" fill="#8fd3ff"/>
+<path d="M14 50L38 40 58 46 82 28 104 32" fill="none" stroke="#0a2540" stroke-width="2.4" stroke-linecap="round"/>
+<text x="59" y="146" text-anchor="middle" fill="#c9d8e8">Tableau dashboards</text>
+</g>
+<!-- report -->
+<g transform="translate(446 270)">
+<rect x="5" y="8" width="100" height="120" rx="12" fill="#04121f" opacity=".45"/>
+<rect width="98" height="118" rx="12" fill="#e6f3fd"/>
+<path d="M68 0h18a12 12 0 0 1 12 12v18z" fill="#b6dcf5"/>
+<path d="M14 22h44M14 38h70M14 52h70M14 66h52" stroke="#0a2540" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+<circle cx="70" cy="94" r="15" fill="url(#g2)"/><path d="M63 94l5 5 9-10" stroke="#fff" stroke-width="2.8" fill="none"/>
+<text x="49" y="146" text-anchor="middle" fill="#c9d8e8">Reporting</text>
+</g>
+</svg>
+</div>
+
+<div class="wrap strip">
+<div><b>4</b><span>years in banking &amp; insurance data</span></div>
+<div><b>8</b><span>professional certifications</span></div>
+<div><b>3</b><span>major financial institutions</span></div>
+<div><b>FR · EN</b><span>bilingual</span></div>
+</div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+.about p{margin:0 0 16px;max-width:62ch}
+.about p.big{font-size:clamp(20px,2.1vw,25px);line-height:1.4;font-weight:400}
+.about .k{color:var(--pink2);font-weight:600}
+@media(max-width:780px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about">
+<div class="wrap">
+<h2>I turn complex financial data into reliable, automated processes</h2>
+<div>
+<p class="big">I design, build and optimise data solutions for banking and insurance — with a rigorous eye for <span class="k">data quality, review and validation</span>.</p>
+<p>I'm known for solving demanding problems through an analytical, proactive and results-oriented approach. I combine strong technical expertise with solid business knowledge of finance — financial steering, regulatory compliance and internal control — and insurance, which lets me work closely with business teams and keep data projects on track.</p>
+<p>I'm committed to delivering reliable, scalable solutions that serve an organisation's strategic objectives. That same rigour, plus fluent French and English, makes me well suited to <span class="k">AI training and LLM evaluation projects in finance and insurance</span>.</p>
+</div>
+</div>
+</section>
+
+<style>
+.xp{background:var(--sea);color:var(--white)}
+.xp h2{margin-bottom:clamp(28px,4vw,48px)}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,4vw,56px);padding:clamp(26px,3vw,40px) 0;border-top:1px solid var(--line)}
+.job .meta b{display:block;font-size:24px;font-weight:600;color:var(--white);line-height:1.15}
+.job .meta span{display:block;color:var(--sky);font-size:15px;margin-top:6px}
+.job .meta .when{display:inline-block;margin-top:14px;background:rgba(143,211,255,.12);color:var(--sky);padding:5px 12px;border-radius:999px;font-size:14px}
+.job .meta .when.now{background:var(--pink);color:#fff}
+.job h3{font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.2}
+.job .role{color:var(--sky);margin:8px 0 18px;font-size:16px}
+.job ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.job li{position:relative;padding-left:20px;color:var(--soft);font-size:16px;line-height:1.5}
+.job li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--pink);transform:rotate(45deg)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid rgba(143,211,255,.4);color:var(--sky)}
+.sub{border-top:1px dashed var(--line);margin-top:28px;padding-top:28px}
+@media(max-width:860px){.job{grid-template-columns:minmax(0,1fr)}.job ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="xp band" id="experience">
+<div class="wrap">
+<h2>Experience</h2>
+<div id="jobs"></div>
+</div>
+</section>
+
+<style>
+.exp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(28px,4vw,48px);border-top:2px solid var(--ink)}
+.exp-g div{padding:26px 24px 8px 0}
+.exp-g div+div{padding-left:24px;border-left:1px solid var(--rule)}
+.exp-g svg{width:44px;height:44px;margin-bottom:14px}
+.exp-g h3{font-size:22px;margin-bottom:10px}
+.exp-g p{margin:0;color:var(--mute);font-size:16px}
+.ai{margin-top:clamp(32px,4vw,56px);background:var(--pink);color:#fff;border-radius:20px;padding:clamp(24px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(18px,4vw,48px);align-items:center}
+.ai h3{font-size:clamp(26px,3vw,36px);font-weight:600}
+.ai ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+.ai li{padding-left:22px;position:relative;font-size:16px}
+.ai li::before{content:"✓";position:absolute;left:0;font-weight:700}
+@media(max-width:860px){.exp-g{grid-template-columns:minmax(0,1fr)}.exp-g div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}.ai{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.ai ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="expertise">
+<div class="wrap">
+<h2>Where I add value</h2>
+<div class="exp-g">
+<div>
+<svg viewBox="0 0 44 44" aria-hidden="true"><rect x="3" y="6" width="38" height="32" rx="7" fill="#8fd3ff"/><path d="M11 28l7-8 6 5 9-11" fill="none" stroke="#0a2540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h3>Banking &amp; finance</h3>
+<p>Financing strategy, financial steering, regulatory compliance and internal control — with a strong focus on accuracy, consistency and traceability of results.</p>
+</div>
+<div>
+<svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4l16 6v11c0 10-7 17-16 20C13 38 6 31 6 21V10z" fill="#ff5c8a"/><path d="M15 22l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+<h3>Insurance</h3>
+<p>Partner data flows end to end: structure checks, business rules, quality controls, API enrichment and automated correction.</p>
+</div>
+<div>
+<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="10" cy="22" r="6" fill="#0a2540"/><circle cx="34" cy="10" r="6" fill="#8fd3ff"/><circle cx="34" cy="34" r="6" fill="#ff5c8a"/><path d="M16 20l12-8M16 24l12 8" stroke="#0a2540" stroke-width="2.6"/></svg>
+<h3>Process automation</h3>
+<p>Robust, scalable Alteryx architectures, industrialised scheduling on Alteryx Server, and standardised workflows that are easy to maintain.</p>
+</div>
+</div>
+<div class="ai">
+<h3>Ready for AI training &amp; LLM evaluation</h3>
+<ul>
+<li>Data quality review &amp; validation</li>
+<li>Rule-based evaluation</li>
+<li>Machine learning fundamentals</li>
+<li>Clear technical writing, FR &amp; EN</li>
+<li>Domain depth in finance</li>
+<li>Domain depth in insurance</li>
+</ul>
+</div>
+</div>
+</section>
+
+<style>
+.sk{background:var(--sea);color:var(--white)}
+.sk .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+.sk p{color:var(--soft);margin:18px 0 0;max-width:30ch}
+.grp+.grp{margin-top:26px}
+.grp h3{font-size:15px;font-weight:600;color:var(--sky);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:9px 16px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:16px}
+.chips span.hot{background:var(--sky);color:var(--sea);border-color:var(--sky);font-weight:600}
+@media(max-width:780px){.sk .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sk band" id="skills">
+<div class="wrap">
+<div><h2>Tools &amp; technologies</h2><p>Highlighted tools are the ones I'm certified in or use daily on client projects.</p></div>
+<div id="skillGroups"></div>
+</div>
+</section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin-top:clamp(28px,4vw,44px)}
+.cert{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:14px;border:1px solid var(--rule);background:light-dark(#f5f9fd,#0a2540)}
+.cert i{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px;color:#fff;background:var(--sea)}
+.cert.tb i{background:#2f6fa8}.cert.ms i{background:#ff5c8a}
+.cert b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.cert span{font-size:14px;color:var(--mute)}
+.cert.prog{border-style:dashed;background:transparent}
+.cert.prog i{background:transparent;border:2px dashed var(--pink2);color:var(--pink2)}
+.ctitle{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px}
+.ctitle p{margin:0;color:var(--mute)}
+</style>
+<section class="band" id="certifications">
+<div class="wrap">
+<div class="ctitle"><h2>Certifications</h2><p>8 earned · 2 in progress</p></div>
+<div class="certs" id="certs"></div>
+</div>
+</section>
+
+<style>
+.edu{background:light-dark(#eaf4fc,#081f36)}
+.edu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--rule)}
+.step .y{font-size:22px;font-weight:300;color:var(--pink2)}
+.step b{display:block;font-size:20px;font-weight:600;line-height:1.25}
+.step span{display:block;color:var(--mute);font-size:15px;margin:4px 0 6px}
+.step p{margin:0;font-size:16px}
+.langs{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.langs div{padding:14px 18px;border-radius:12px;background:var(--paper);border:1px solid var(--rule)}
+.langs b{display:block;font-size:18px}.langs span{font-size:14px;color:var(--mute)}
+@media(max-width:780px){.edu .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.step{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="edu band" id="education">
+<div class="wrap">
+<div>
+<h2>Education &amp; languages</h2>
+<div class="langs"><div><b>French</b><span>Bilingual</span></div><div><b>English</b><span>Bilingual</span></div></div>
+</div>
+<div class="steps">
+<div class="step"><div class="y">2021–22</div><div><b>Master's in Data Mining &amp; Business Intelligence</b><span>Université Sorbonne Paris Nord</span><p>Database management, data visualisation, data mining and machine learning.</p></div></div>
+<div class="step"><div class="y">2017–20</div><div><b>Bachelor's in Computer Science</b><span>Université Sorbonne Paris Nord</span><p>Database modelling, programming languages and algorithm design.</p></div></div>
+<div class="step"><div class="y">Outside work</div><div><b>Trading &amp; financial markets</b><p>Following market trends, analysing stocks and managing a personal investment portfolio.</p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.ct{background:var(--sea);color:var(--white)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.ct h2{font-size:clamp(36px,5.4vw,64px)}
+.ct p{color:var(--soft);margin:18px 0 0;max-width:40ch}
+.mail{display:flex;flex-direction:column;gap:12px}
+.mail a.m{font-size:clamp(20px,2.4vw,28px);font-weight:600;color:var(--white);text-decoration:none;border-bottom:2px solid var(--pink);padding-bottom:6px;overflow-wrap:anywhere}
+.mail .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.mail button{font:inherit;font-size:16px;font-weight:600;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--pink);color:#fff;cursor:pointer}
+.mail span{color:var(--sky);font-size:15px}
+footer{background:var(--deep);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:20px}
+footer a{color:var(--sky)}
+@media(max-width:780px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ct band" id="contact">
+<div class="wrap">
+<div><h2>Let's work together</h2><p>Open to data projects in banking and insurance, and to AI training and LLM evaluation missions in finance.</p></div>
+<div class="mail">
+<a class="m" href="mailto:mokriouile@gmail.com">mokriouile@gmail.com</a>
+<div class="row"><button id="copy" type="button">Copy email</button><span id="copied" aria-live="polite">Based in the Paris area, France</span></div>
+</div>
+</div>
+</section>
+<footer><div class="wrap" style="padding-inline:max(5vw,16px);max-width:none"><span>© 2026 Mouaad Kriouile</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const jobs=[
+{org:"CGI",sub:"Paris, France",when:"Since April 2024",now:true,projects:[
+{title:"Dexia — Consolidation project",scope:"Financing strategy and financial steering · since June 2025",role:"Tech Lead Data — technical design and optimisation of Alteryx processes",pts:[
+"Led the modernisation of financial processes with robust data-flow architectures aligned with strategic needs.",
+"Reviewed and validated developments to ensure the quality, consistency and maintainability of workflows.",
+"Provided technical coordination and supported the project team in delivering data solutions.",
+"Designed automated data processing that cut production lead times and made results more reliable.",
+"Structured and standardised workflows for easier maintenance, long-term sustainability and better performance.",
+"Built dynamic, scalable processes that adapt to regulatory and business changes.",
+"Shared best practices and coached teams to harmonise approaches.",
+"Managed deployment cycles for smooth production releases and operational continuity.",
+"Worked on financing-strategy and steering data with a focus on accuracy, consistency and traceability."
+],tags:["Alteryx Designer","Alteryx Server","SQL","Excel (advanced)"]},
+{title:"Covéa — Apogée project",scope:"Automation and centralisation of partner data flows · 1 year 2 months",role:"Scalable Alteryx solutions for financial challenges",pts:[
+"Automated and integrated insurance partner data flows, checking their structure and centralising the data.",
+"Implemented business controls and dynamic data enrichment via API from other internal sources.",
+"Industrialised scheduled workflow execution for processing with no manual intervention.",
+"Designed and maintained complex workflows and ran performance tests for optimal efficiency.",
+"Built an automated correction system driven by predefined actions from a business application.",
+"Deployed and maintained workflows on Alteryx Server with execution monitoring and dependency management.",
+"Led business workshops to refine requirements and ensure solutions were properly implemented.",
+"Trained business users, supported functional changes and maintained documentation."
+],tags:["Alteryx Designer","Alteryx Server","Tableau","SQL","Python","Postman","REST APIs (JSON, XML)","Excel (advanced)"]}
+]},
+{org:"Caisse des Dépôts",sub:"Paris, France",when:"Mar 2022 – Mar 2024",projects:[
+{title:"Internal Control and Compliance Department",scope:"Data Analyst · 2 years",role:"Advanced data processing and regulatory analysis",pts:[
+"Automated financial data processing with high-performance ETL workflows in Alteryx.",
+"Applied business rules and quality controls to meet compliance requirements.",
+"Designed predictive models and ran statistical analyses to address regulatory requirements.",
+"Built interactive Tableau dashboards to track key performance indicators.",
+"Improved workflow efficiency through best practices and optimised design.",
+"Worked closely with business teams to align compliance needs with proposed solutions.",
+"Gained in-depth knowledge of financial regulation, internal control and compliance in a major financial institution."
+],tags:["Alteryx Designer","Tableau Desktop","Tableau Server","Python (pandas, scikit-learn)","R","SAS","Excel (advanced)"]}
+]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div class="meta"><b>${j.org}</b><span>${j.sub}</span><span class="when${j.now?' now':''}">${j.when}</span></div><div>${j.projects.map((p,i)=>`<div class="${i?'sub':''}"><h3>${p.title}</h3><div class="role">${p.scope}<br>${p.role}</div><ul>${p.pts.map(t=>`<li>${t}</li>`).join('')}</ul><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div></div>`).join('')}</div></article>`).join('');
+
+const groups=[
+["Data preparation & automation",["*Alteryx Designer","*Alteryx Server","Talend","SQL","Excel (advanced)"]],
+["Analytics & data science",["*Python (pandas, scikit-learn)","R","SAS","Machine learning"]],
+["Visualisation",["*Tableau","*Power BI"]],
+["Data platforms & cloud",["Snowflake","Databricks","Azure","AWS","GCP"]],
+["Integration",["REST APIs (JSON, XML)","Postman"]],
+["Collaboration",["Jira","Confluence","Microsoft Office"]]
+];
+document.getElementById('skillGroups').innerHTML=groups.map(([h,c])=>`<div class="grp"><h3>${h}</h3><div class="chips">${c.map(x=>x[0]==='*'?`<span class="hot">${x.slice(1)}</span>`:`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const certs=[
+["ax","Ax","Alteryx Server Implementation","Alteryx"],
+["ax","Ax","Alteryx Server Administration","Alteryx"],
+["ax","Ax","Alteryx Designer Advanced","Alteryx"],
+["ax","Ax","Alteryx Designer Core","Alteryx"],
+["ax","Ax","Alteryx Designer Cloud Core","Alteryx"],
+["ax","ML","Machine Learning Fundamentals","Alteryx micro-credential"],
+["tb","Tb","Tableau Desktop Certified Associate","Tableau"],
+["ms","PL","Power BI Data Analyst Associate","Microsoft · Exam PL-300"],
+["prog","…","AMF Certification","Autorité des Marchés Financiers · in progress"],
+["prog","…","Azure AI Fundamentals","Microsoft · Exam AI-901 · in progress"]
+];
+document.getElementById('certs').innerHTML=certs.map(([c,i,t,s])=>`<div class="cert ${c}"><i>${i}</i><div><b>${t}</b><span>${s}</span></div></div>`).join('');
+
+const btn=document.getElementById('copy'),msg=document.getElementById('copied');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mokriouile@gmail.com');msg.textContent='Email copied'}catch(e){msg.textContent='Copy failed — select the address above'}});
+}
+</script>
+</body>
+</html>
